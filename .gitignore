@@ -1,0 +1,13 @@
+build/
+out/
+.vs/
+*.log
+*.pdb
+*.dll
+*.ilk
+*.exp
+*.lib
+*.obj
+*.user
+release/
+*.zip
